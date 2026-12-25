@@ -4,3 +4,7 @@
 
 - 作者交流 QQ 群：**`1125224586`**
 - 站内同步极速版：[https://aishownow.cn/nair/tutorials/ai-novel-0-to-1/](https://aishownow.cn/nair/tutorials/ai-novel-0-to-1/)
+
+## 已更新章节
+
+- **Day 01**：[想用 AI 写长篇网文，工具到底怎么选？（2026 开源框架实测）](./ep01/README.md)
