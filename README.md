@@ -3,11 +3,11 @@
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![De-AI Model](https://img.shields.io/badge/开源去AI味模型-Qwen3.5--Novel--DeAI-2E8B70)](https://github.com/soiyu/Qwen3.5-Novel-DeAI)
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-Qwen3.5--4B--Novel--DeAI--v7.3-yellow)](https://huggingface.co/soiyu/Qwen3.5-4B-Novel-DeAI-v7.3)
-[![Online Studio](https://img.shields.io/badge/在线润稿台-改笔_Gaibi_去AI味润色-0F766E)](https://aishownow.cn/nair/)
+[![Online Studio](https://img.shields.io/badge/在线润稿台-改笔_Gaibi_去AI味润色-0F766E)](https://no.aishownow.cn/)
 
 > **前提**：别信什么“AI 一键日更十万字”，<mark><strong>不要去写你自己都不看的小说</strong></mark>。连你自己都读不下去的流水账，生成再快也只是电子垃圾。
 
-本仓库是 **改笔（Gaibi）** 维护的 14 期日更实战系列 **《AI 实战写网文：从 0 到 1 系列教程》** 开源图文与模板总库，配套 **[站内超轻量教程专区](https://aishownow.cn/nair/tutorials/ai-novel-0-to-1/)** 同步更新。
+本仓库是 **改笔（Gaibi）** 维护的 14 期日更实战系列 **《AI 实战写网文：从 0 到 1 系列教程》** 开源图文与模板总库，配套 **[站内超轻量教程专区](https://no.aishownow.cn/tutorials/ai-novel-0-to-1/)** 同步更新。
 
 我们不发半吊子试水小说去赌上架，也不堆散乱无用的“百条万能提示词”——全程基于开源写作技能包 **[zenstory-ai/oh-story](https://github.com/zenstory-ai/oh-story)** 实战拆解，手把手带你把 **扫榜拆文、设定锁定、伏笔按点回收、高潮有张力、多视角对抗审稿、保真去AI味与网文润色** 跑成一套普通网文作者就能稳定复用的 AI 写小说流水线。
 
@@ -16,9 +16,9 @@
 ## 交流与同步阅读
 
 - **作者实战交流 QQ 总群**：**`1125224586`**（进群备注：`GitHub` 或 `看第几课来的`，交流大纲、伏笔账本、`oh-story` 环境配置与去AI味润色实战）
-- **在线教程专区（免梯子极速访问）**：[https://aishownow.cn/nair/tutorials/ai-novel-0-to-1/](https://aishownow.cn/nair/tutorials/ai-novel-0-to-1/)
+- **在线教程专区（免梯子极速访问）**：[https://no.aishownow.cn/tutorials/ai-novel-0-to-1/](https://no.aishownow.cn/tutorials/ai-novel-0-to-1/)
 - **开源去AI味模型与长章润色工具集**：[GitHub · `soiyu/Qwen3.5-Novel-DeAI`](https://github.com/soiyu/Qwen3.5-Novel-DeAI) / [Hugging Face · `soiyu/Qwen3.5-4B-Novel-DeAI-v7.3`](https://huggingface.co/soiyu/Qwen3.5-4B-Novel-DeAI-v7.3)（Apache-2.0，6GB 显存本地离线润色）
-- **免部署在线去AI味润色与检测**：**[改笔（Gaibi）在线润稿台](https://aishownow.cn/nair/)**（网文 / 公众号双垂类 27B 模型，注册免费试改约 1 万字） · **[免费中文 AI 味检测器](https://aishownow.cn/nair/checker.html)**
+- **免部署在线去AI味润色与检测**：**[改笔（Gaibi）在线润稿台](https://no.aishownow.cn/)**（网文 / 公众号双垂类 27B 模型，注册免费试改约 1 万字） · **[免费中文 AI 味检测器](https://no.aishownow.cn/checker.html)**
 
 ---
 
