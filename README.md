@@ -3,6 +3,7 @@
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![De-AI Model](https://img.shields.io/badge/开源去AI味模型-Qwen3.5--Novel--DeAI-2E8B70)](https://github.com/soiyu/Qwen3.5-Novel-DeAI)
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-Qwen3.5--4B--Novel--DeAI--v7.3-yellow)](https://huggingface.co/soiyu/Qwen3.5-4B-Novel-DeAI-v7.3)
+[![ModelScope](https://img.shields.io/badge/ModelScope_国内高速-Qwen3.5--4B--DeAI-624AFF)](https://www.modelscope.cn/models/soiyu6688/Qwen3.5-4B-Novel-DeAI-v7.3)
 [![Online Studio](https://img.shields.io/badge/在线润稿台-改笔_Gaibi_去AI味润色-0F766E)](https://no.aishownow.cn/)
 
 > **前提**：别信什么“AI 一键日更十万字”，<mark><strong>不要去写你自己都不看的小说</strong></mark>。连你自己都读不下去的流水账，生成再快也只是电子垃圾。
@@ -17,8 +18,8 @@
 
 - **作者实战交流 QQ 总群**：**`1125224586`**（进群备注：`GitHub` 或 `看第几课来的`，交流大纲、伏笔账本、`oh-story` 环境配置与去AI味润色实战）
 - **在线教程专区（免梯子极速访问）**：[https://no.aishownow.cn/tutorials/ai-novel-0-to-1/](https://no.aishownow.cn/tutorials/ai-novel-0-to-1/)
-- **开源去AI味模型与长章润色工具集**：[GitHub · `soiyu/Qwen3.5-Novel-DeAI`](https://github.com/soiyu/Qwen3.5-Novel-DeAI) / [Hugging Face · `soiyu/Qwen3.5-4B-Novel-DeAI-v7.3`](https://huggingface.co/soiyu/Qwen3.5-4B-Novel-DeAI-v7.3)（Apache-2.0，6GB 显存本地离线润色）
-- **免部署在线去AI味润色与检测**：**[改笔（Gaibi）在线润稿台](https://no.aishownow.cn/)**（网文 / 公众号双垂类 27B 模型，注册免费试改约 1 万字） · **[免费中文 AI 味检测器](https://no.aishownow.cn/checker.html)**
+- **开源去AI味模型与长章润色工具集**：[GitHub · `soiyu/Qwen3.5-Novel-DeAI`](https://github.com/soiyu/Qwen3.5-Novel-DeAI) / [魔搭国内高速 · `soiyu6688/Qwen3.5-4B-Novel-DeAI-v7.3`](https://www.modelscope.cn/models/soiyu6688/Qwen3.5-4B-Novel-DeAI-v7.3) / [Hugging Face · `soiyu/Qwen3.5-4B-Novel-DeAI-v7.3`](https://huggingface.co/soiyu/Qwen3.5-4B-Novel-DeAI-v7.3)（Apache-2.0，6GB 显存本地离线润色）
+- **免部署在线去AI味润色与检测**：**[改笔（Gaibi）在线润稿台](https://no.aishownow.cn/)**（网文 / 公众号双垂类 27B 模型，注册免费试改约 1 万字） · **[免费中文 AI 味检测器](https://no.aishownow.cn/checker.html)** · **[魔搭免费创空间体检台](https://www.modelscope.cn/studios/soiyu6688/chinese-ai-cliche-detector)**
 
 ---
 
