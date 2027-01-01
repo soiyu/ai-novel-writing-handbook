@@ -27,6 +27,7 @@
 
 | 期数 | 教程主题 | 核心可复用产物 | 状态 |
 |---|---|---|---|
+| **新手特辑** | [零基础保姆级！5 步装好 AI 写小说神器 oh-story（DSH 真机一步步教，照抄就能开写）](./series_01_ai_novel/ep00_install/README.md) | 国产三大桌面 Agent 选型（DSH / WorkBuddy / 豆包）+ DSH 真机 5 步全自动安装指令 + `oh-story` 常用命令速查 | 已发布 |
 | **Day 01** | [想用 AI 写长篇网文，工具到底怎么选？（2026 开源框架实测）](./series_01_ai_novel/ep01/README.md) | Top 6 实测横评 + `oh-story` 切国内镜像源一键安装提示词 | 已发布 |
 | **Day 02** | [工作台搭好先别急着写：锁死「作者记忆」，彻底戒掉 AI 流水账！](./series_01_ai_novel/ep02/README.md) | 搭台 3 避坑 + `Author Memory` 6 层优先级图解 + 同场景真稿对照 + 一键提示词 | 已发布 |
 | **Day 03** | [别让 AI 直接写第一章！开书前先扫榜，3 步拆出爆款「黄金三章」](./series_01_ai_novel/ep03/README.md) | V1/V2 红圈对照 + 四平台扫榜指标 + 黄金三章自动停靠拆文与一键提示词 | 已发布 |
